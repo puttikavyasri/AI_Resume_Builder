@@ -1,16 +1,54 @@
-# React + Vite
+# AI Resume Builder 🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An AI-powered Resume Builder developed using **React.js** and **Google Gemini API** to help users create professional and ATS-friendly resumes.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **AI Resume Generation:** Generate professional resume content using Google Gemini API.
+- **AI Content Enhancement:** Improve resume descriptions and professional summaries.
+- **Job-Specific Customization:** Generate relevant content based on job descriptions.
+- **User-Friendly Interface:** Simple and responsive design.
+- **ATS-Friendly Content:** Create resumes with clear and professional formatting.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend:** React.js, JavaScript, HTML, CSS
+- **AI Integration:** Google Gemini API
+- **Build Tool:** Vite
+- **Version Control:** Git and GitHub
 
-## Expanding the ESLint configuration
+## Installation and Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/puttikavyasri/AI_Resume_Builder.git
+   ```
+
+2. Navigate to the project folder:
+
+   ```bash
+   cd AI_Resume_Builder
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+## Project Purpose
+
+The main goal of this project is to simplify resume creation using Artificial Intelligence and help job seekers prepare professional resumes efficiently.
+
+## Author
+
+**Kavya Sri Putti**
+
+GitHub: [puttikavyasri](https://github.com/puttikavyasri)
